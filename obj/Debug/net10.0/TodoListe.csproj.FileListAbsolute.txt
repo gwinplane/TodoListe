@@ -1,0 +1,14 @@
+C:\Dev\03_Projects\TodoListe\bin\Debug\net10.0\TodoListe.exe
+C:\Dev\03_Projects\TodoListe\bin\Debug\net10.0\TodoListe.deps.json
+C:\Dev\03_Projects\TodoListe\bin\Debug\net10.0\TodoListe.runtimeconfig.json
+C:\Dev\03_Projects\TodoListe\bin\Debug\net10.0\TodoListe.dll
+C:\Dev\03_Projects\TodoListe\bin\Debug\net10.0\TodoListe.pdb
+C:\Dev\03_Projects\TodoListe\obj\Debug\net10.0\TodoListe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\03_Projects\TodoListe\obj\Debug\net10.0\TodoListe.AssemblyInfoInputs.cache
+C:\Dev\03_Projects\TodoListe\obj\Debug\net10.0\TodoListe.AssemblyInfo.cs
+C:\Dev\03_Projects\TodoListe\obj\Debug\net10.0\TodoListe.csproj.CoreCompileInputs.cache
+C:\Dev\03_Projects\TodoListe\obj\Debug\net10.0\TodoListe.dll
+C:\Dev\03_Projects\TodoListe\obj\Debug\net10.0\refint\TodoListe.dll
+C:\Dev\03_Projects\TodoListe\obj\Debug\net10.0\TodoListe.pdb
+C:\Dev\03_Projects\TodoListe\obj\Debug\net10.0\TodoListe.genruntimeconfig.cache
+C:\Dev\03_Projects\TodoListe\obj\Debug\net10.0\ref\TodoListe.dll
