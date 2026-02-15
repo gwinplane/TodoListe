@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Text.Json;
 namespace TodoListe
     {
     class Program
@@ -10,8 +11,9 @@ namespace TodoListe
           
             
             List<string> aufgaben = new List<string>();
-
             
+
+
 
             while (true) // Endlosschleife, bis der Benutzer sich entscheidet zu beenden
             {
@@ -35,7 +37,7 @@ namespace TodoListe
                 {
                     case 1:
                         // Aufgabe hinzufügen
-                        Console.Write("Neue Aufgabe: ");
+                        Console.Write("Neue Aufgabe:");
                         string neueAufgabe = Console.ReadLine();
 
                         if (!string.IsNullOrWhiteSpace(neueAufgabe))
@@ -67,10 +69,62 @@ namespace TodoListe
                         }
                         break;
                     case 3:
-                        Console.WriteLine("Option 3 gewählt!");
+                    // Aufgabe löschen
+                   
+                        // Alle Aufgaben anzeigen
+                        Console.WriteLine("\n=== DEINE AUFGABEN ===");
+                        int nr = 1;  // ← Anderer Name!
+                        foreach (string aufgabe in aufgaben)
+                        {
+                            Console.WriteLine($"{nr}. {aufgabe}");
+                            nr++;
+                        }
+
+                        // Frage nach Nummer
+                        Console.Write("\nWelche Aufgabe löschen? (Nummer): ");
+                        if (!int.TryParse(Console.ReadLine(), out int loeschNummer))
+                        {
+                            Console.WriteLine("❌ Ungültige Eingabe!");
+                            break;
+                        }
+
+                        // Index berechnen
+                        int loeschIndex = loeschNummer - 1;
+
+                        // Prüfe und lösche
+                        if (loeschIndex >= 0 && loeschIndex < aufgaben.Count)
+                        {
+                            string geloeschteAufgabe = aufgaben[loeschIndex];
+                            aufgaben.RemoveAt(loeschIndex);
+                            Console.WriteLine($"✅ Aufgabe \"{geloeschteAufgabe}\" wurde gelöscht!");
+                        }
+                        else
+                        {
+                            Console.WriteLine("❌ Ungültige Nummer!");
+                        }
                         break;
+
+
                     case 4:
-                        Console.WriteLine("Option 4 gewählt!");
+                        // Alle löschen
+                        if (aufgaben.Count == 0)
+                        {
+                            Console.WriteLine("Liste ist bereits leer!");
+                            break;
+                        }
+
+                        Console.Write("Wirklich ALLE Aufgaben löschen? (j/n): ");
+                        string antwort = Console.ReadLine()?.ToLower();
+
+                        if (antwort == "j" || antwort == "ja")
+                        {
+                            aufgaben.Clear();
+                            Console.WriteLine("Alle Aufgaben wurden gelöscht!");
+                        }
+                        else
+                        {
+                            Console.WriteLine("Abgebrochen!");
+                        }
                         break;
                     case 5:
                         Console.WriteLine("Auf Wiedersehen!");
@@ -96,6 +150,7 @@ namespace TodoListe
 
 
         }   
+
 
    };
 

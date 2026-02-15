@@ -12,3 +12,4 @@ C:\Dev\03_Projects\TodoListe\obj\Debug\net10.0\refint\TodoListe.dll
 C:\Dev\03_Projects\TodoListe\obj\Debug\net10.0\TodoListe.pdb
 C:\Dev\03_Projects\TodoListe\obj\Debug\net10.0\TodoListe.genruntimeconfig.cache
 C:\Dev\03_Projects\TodoListe\obj\Debug\net10.0\ref\TodoListe.dll
+C:\Dev\03_Projects\TodoListe\obj\Debug\net10.0\TodoListe.sourcelink.json

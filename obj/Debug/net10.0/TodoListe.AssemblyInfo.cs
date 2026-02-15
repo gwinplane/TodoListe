@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TodoListe")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6f7513e7b57dc55596ec2cace60d99024ef5c29b")]
 [assembly: System.Reflection.AssemblyProductAttribute("TodoListe")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TodoListe")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
